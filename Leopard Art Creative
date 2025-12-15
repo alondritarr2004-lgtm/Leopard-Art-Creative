@@ -1,0 +1,73 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Taller Creativo</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Taller Creativo 🎨</h1>
+    <p>Playeras, tazas y productos personalizados</p>
+
+    <a href="https://instagram.com/TU_INSTAGRAM" class="btn-instagram" target="_blank">
+        Ver Instagram
+    </a>
+</header>
+
+<!-- CATÁLOGO -->
+<section class="catalogo">
+
+    <div class="producto">
+        <img src="img/playera.jpg">
+        <h2>Playeras Personalizadas</h2>
+        <p>Desde $150 MXN</p>
+        <button onclick="comprar('Playeras personalizadas')">Cotizar</button>
+    </div>
+
+    <div class="producto">
+        <img src="img/taza.jpg">
+        <h2>Tazas Personalizadas</h2>
+        <p>Desde $120 MXN</p>
+        <button onclick="comprar('Tazas personalizadas')">Cotizar</button>
+    </div>
+
+    <div class="producto">
+        <img src="img/gorra.jpg">
+        <h2>Gorras Personalizadas</h2>
+        <p>Desde $180 MXN</p>
+        <button onclick="comprar('Gorras personalizadas')">Cotizar</button>
+    </div>
+
+</section>
+
+<!-- GALERÍA -->
+<section class="galeria">
+    <h2>Trabajos realizados</h2>
+
+    <div class="galeria-grid">
+        <img src="img/trabajo1.jpg">
+        <img src="img/trabajo2.jpg">
+        <img src="img/trabajo3.jpg">
+        <img src="img/trabajo4.jpg">
+    </div>
+</section>
+
+<!-- INFO -->
+<section class="info">
+    <h2>¿Cómo trabajamos?</h2>
+    <p>
+        Diseños 100% personalizados. Mayoreo y menudeo.
+        Escríbenos por WhatsApp y te cotizamos rápido.
+    </p>
+</section>
+
+<!-- BOTÓN WHATSAPP FLOTANTE -->
+<a class="whatsapp" href="#" onclick="whatsappGeneral()">💬</a>
+
+<script src="script.js"></script>
+</body>
+</html>
